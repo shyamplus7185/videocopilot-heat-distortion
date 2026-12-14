@@ -69,3 +69,4 @@ Raise the noise detail or export at a higher bit depth to smooth gradient bandin
 Videocopilot Heat Distortion is a plugin by Video Copilot. Windows is a trademark of Microsoft Corporation. All other names are property of their respective owners.
 
 <!-- m:54362e18df -->
+
